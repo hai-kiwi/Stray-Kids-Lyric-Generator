@@ -1,4 +1,4 @@
-# Stray-Kids-Lyric-Generator
+# Stray Kids Lyric Generator
 This project generates a Stray Kids song lyric—either entirely random or a random lyric from a specific emotion (as of right now, sad, romantic, hopeful, or confident) decided by the user upon running the code. Currently, the user can also input their own desired Stray Kids lyric that is not present in the bank.
 
 ## Code details
