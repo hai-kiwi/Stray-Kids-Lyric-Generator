@@ -14,7 +14,7 @@ The programmer of this project started working on this on June 6th, 2026.
 
 ## Stray Kids details
 **Who are Stray Kids?**  
-They are a South Korean boy group composed of eight members—Bang Chan, Lee Know, Changbin, Hyunjin, HAN, Felix, Seungmin, and I.N. Widely known for their diverse range of songs and fierce stage performances, they are also mainly self-produced (producing most of their songs).   
+They are a South Korean boy group composed of eight members—Bang Chan, Lee Know, Changbin, Hyunjin, HAN, Felix, Seungmin, and I.N. Widely known for their diverse range of songs and fierce stage performances, they are also mainly self-produced (producing most of their songs). They primarily sing in Korean, English, and Japanese.  
 
 **What songs are currently in the bank?**  
 Ordered from oldest to newest (of release date):  
