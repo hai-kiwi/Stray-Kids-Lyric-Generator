@@ -13,6 +13,7 @@ sad_song_lyric = [
     "Footprints won't last long, they'll be erased\n-Stray Kids, 'Lonely St.'",
     "If I could love someone again, could it be better than then?\n-Stray Kids, 'Stars and Raindrops (Seungmin)'",
     "I'm left to rely on a broken compass to swim in an open sea\n-Stray Kids, 'Broken Compass'",
+    "In my arms, only the emptiness remains\n-Stray Kids, 'Levanter'"
     ]
 hopeful_song_lyric = [
     "It's the darkest of all before the dawn\n-Stray Kids, 'Levanter (English Ver.)'",
@@ -34,7 +35,9 @@ hopeful_song_lyric = [
     "As long as I stay with my heart, I can rely on a broken compass\n-Stray Kids, 'Broken Compass'",
     "Even if I shed more tears in the future, I'll tighten my first, heading for tomorrow\n-Stray Kids, 'Scars'",
     "I'll take back the smile that I had forgotten, look up and walk, dazzingly, my scars, I will show it all\n-Stray Kids, 'Scars'",
-    "The rough and tiring typhoon has passed, now I can see a thousand miles in front of me\n-Stray Kids, 'The View'"
+    "The rough and tiring typhoon has passed, now I can see a thousand miles in front of me\n-Stray Kids, 'The View'",
+    "Like the fallen leaves under the tree, even if I eventually get stamped on in the snow, now I rise above you looking for the spring\n-Stray Kids, 'Levanter'",
+    "I wanna be myself, even if it's still strange\n-Stray Kids, 'Levanter'"
     ]
 romantic_song_lyric = [
     "Like the love of a novel, I've begun a journey towards you\n-Stray Kids, 'Novel'",
@@ -63,7 +66,12 @@ confident_song_lyric = [
     "What doesn't kill me only makes me stronger\n-Stray Kids, 'Saiyan'",
     "Even if I fall a thousand times, I'll get up\n-Stray Kids, 'Saiyan'",
     "I won't lower my head to your damn attacks, let 'em rain down 'cause I'm not scared of your pointing fingers\n-Stray Kids, 'I GOT IT (HAN)'",
-    "I'm not a kid I won't be ashamed, I take on dangerous challenges to create something even more amazing\n-Stray Kids, 'I GOT IT (HAN)'"
+    "I'm not a kid I won't be ashamed, I take on dangerous challenges to create something even more amazing\n-Stray Kids, 'I GOT IT (HAN)'",
+    "Leave us be, we'll find what we want, our own way\n-Stray Kids, 'This & That'",
+    "The way I've always wanted to go, I run it, run it, run it\n-Stray Kids, 'This & That'",
+    "Always wanting more, never dodge a challenge\n-Stray Kids, 'This & That'",
+    "Let's get it, catch the chance, matching with success\n-Stray Kids, 'This & That'",
+    "If you can't choose, you can have both\n-Stray Kids, 'This & That'"
 ]
     
 #appears when users input an invalid option
