@@ -18,6 +18,7 @@ They are a South Korean boy group composed of eight members—Bang Chan, Lee Kno
 
 **What songs are currently in the bank?**  
 Ordered from oldest to newest (of release date):
+- Levanter
 - Double Knot (English Ver.)
 - Levanter (English Ver.)
 - SLUMP (English Ver.)
@@ -48,6 +49,7 @@ Ordered from oldest to newest (of release date):
 - Hollow
 - Phoenix
 - RUN IT
+- This & That
 
 More song lyrics from more songs will be added occasionally! Additionally, major updates, too, probably, such as the ability for the user to implement their own personal bank, and making this into a widget to be able to be put onto the desktop home screen.  
 
