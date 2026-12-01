@@ -47,9 +47,12 @@ Ordered from oldest to newest (of release date):
 - U (Feat. TABLO)
 - Unfair (Felix)
 - Hollow
+- Never Alone
+- 宿命
 - Phoenix
 - RUN IT
 - This & That
+- SUIATSU
 
 More song lyrics from more songs will be added occasionally! Additionally, major updates, too, probably, such as the ability for the user to implement their own personal bank, and making this into a widget to be able to be put onto the desktop home screen.  
 
