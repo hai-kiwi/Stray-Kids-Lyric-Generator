@@ -13,7 +13,8 @@ sad_song_lyric = [
     "Footprints won't last long, they'll be erased\n-Stray Kids, 'Lonely St.'",
     "If I could love someone again, could it be better than then?\n-Stray Kids, 'Stars and Raindrops (Seungmin)'",
     "I'm left to rely on a broken compass to swim in an open sea\n-Stray Kids, 'Broken Compass'",
-    "In my arms, only the emptiness remains\n-Stray Kids, 'Levanter'"
+    "In my arms, only the emptiness remains\n-Stray Kids, 'Levanter'",
+    "Even though this is the place I dreamed of, I'm running out of breath\n-Stray Kids, 'SUIATSU'"
     ]
 hopeful_song_lyric = [
     "It's the darkest of all before the dawn\n-Stray Kids, 'Levanter (English Ver.)'",
@@ -37,7 +38,8 @@ hopeful_song_lyric = [
     "I'll take back the smile that I had forgotten, look up and walk, dazzingly, my scars, I will show it all\n-Stray Kids, 'Scars'",
     "The rough and tiring typhoon has passed, now I can see a thousand miles in front of me\n-Stray Kids, 'The View'",
     "Like the fallen leaves under the tree, even if I eventually get stamped on in the snow, now I rise above you looking for the spring\n-Stray Kids, 'Levanter'",
-    "I wanna be myself, even if it's still strange\n-Stray Kids, 'Levanter'"
+    "I wanna be myself, even if it's still strange\n-Stray Kids, 'Levanter'",
+    "Until the end, we keep to believe and try\n-Stray Kids, 'Never Alone'"
     ]
 romantic_song_lyric = [
     "Like the love of a novel, I've begun a journey towards you\n-Stray Kids, 'Novel'",
@@ -48,6 +50,7 @@ romantic_song_lyric = [
     "You can show me your tears that you've been quietly hiding\n-Stray Kids, 'Silent Cry'",
     "Don't be the only one hurting, give me your silent cry\n-Stray Kids, 'Silent Cry",
     "Just lean on me, 'cause I won't let you go\n-Stray Kids, 'Silent Cry'",
+    "No darkness can stain us because the stars in the sky will shine upon us\n-Stray Kids, '宿命'"
     ]
 confident_song_lyric = [
     "I'm the owner of my goal, lucky to have me as an owner\n-Stray Kids, 'Chk Chk Boom -Japanese ver.-'",
@@ -71,7 +74,9 @@ confident_song_lyric = [
     "The way I've always wanted to go, I run it, run it, run it\n-Stray Kids, 'This & That'",
     "Always wanting more, never dodge a challenge\n-Stray Kids, 'This & That'",
     "Let's get it, catch the chance, matching with success\n-Stray Kids, 'This & That'",
-    "If you can't choose, you can have both\n-Stray Kids, 'This & That'"
+    "If you can't choose, you can have both\n-Stray Kids, 'This & That'",
+    "Even when the waves get rough, rushing forward, our flow won't break\n-Stray Kids, 'Never Alone'",
+    "Our action speaks louder than the crashing waves\n-Stray Kids, 'Never Alone'"
 ]
     
 #appears when users input an invalid option
@@ -127,7 +132,4 @@ if own_lyric == "no":
         all_lyrics = sad_song_lyric + romantic_song_lyric + hopeful_song_lyric + confident_song_lyric
         print()
         print(random.choice(all_lyrics))
-
-
-        
-
+    
